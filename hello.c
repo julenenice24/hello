@@ -1,7 +1,13 @@
 #include <stdio.h>
 
 int main() {
+    char name[50];
 
-    printf("Hello World!\n");
+    printf("Enter your name: ");
+    scanf("%49s", name);
+
+    printf("Hello, %s! Welcome to Git.\n", name);
+
     return 0;
 }
+
